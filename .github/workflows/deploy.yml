@@ -63,7 +63,7 @@ jobs:
       # pnpm at the version `package.json` pins, Node.js at `.nvmrc`'s, then the dependencies.
       - &setup
         name: Set up pnpm, Node.js and dependencies
-        uses: pnpm/setup@fa36a5ef7dcdefc3a7cb25655c122e00cf6e636e # v3.1.2
+        uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
           cache: true
           # pnpm already won't change the lockfile in CI, but without one it would resolve from the registry.
@@ -162,7 +162,7 @@ jobs:
           fi
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: ${{ env.BUILD_PATH }}/dist
 
